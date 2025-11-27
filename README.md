@@ -1,6 +1,6 @@
 # Comparador de Preços com IA
 
-Sistema completo de comparação de preços utilizando IA generativa para identificação precisa de produtos.
+Sistema completo de comparação de preços utilizando IA generativa para identificação precisa de produtos...
 
 ## Funcionalidades
 
